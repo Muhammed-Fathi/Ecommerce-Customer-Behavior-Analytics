@@ -1,0 +1,30 @@
+# E-Commerce Customer Behavior Analysis Using Data Mining
+# Tested on Python 3.11 (Linux, CPython 3.11.2). Every package below ships
+# pre-built wheels for Windows (win_amd64, CPython 3.11) and Linux, so the
+# installation steps in README.md do not need a C/C++ compiler.
+#
+# Install with:  python -m pip install -r requirements.txt
+
+# Core data handling
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+
+# Machine learning
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+
+# Association rule mining (Apriori)
+mlxtend==0.25.0
+
+# Visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Notebook tooling
+jupyterlab==4.6.6
+ipykernel==7.4.0
+nbconvert==7.17.2
+nbclient==0.11.0
+nbformat==5.11.1

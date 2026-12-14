@@ -1,0 +1,8 @@
+statistic,raw_data,sessions (cleaned),difference
+rows,12330.0,12330.0,0.0
+columns,18.0,18.0,0.0
+missing cells,0.0,0.0,0.0
+exact duplicate rows,125.0,125.0,0.0
+distinct feature-vector groups,12205.0,12205.0,0.0
+purchase sessions,1908.0,1908.0,0.0
+purchase rate (%),15.47,15.47,0.0

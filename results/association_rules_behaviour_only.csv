@@ -1,0 +1,198 @@
+rule,support,confidence,lift
+"BounceRate_High, ProductPages_Low  →  ExitRate_High",0.123439,0.889019,3.482084
+"ExitRate_High  →  AdminPages_None, BounceRate_High",0.143958,0.563850,3.342438
+"AdminPages_None, BounceRate_High  →  ExitRate_High",0.143958,0.853365,3.342438
+"BounceRate_High, ProductTime_Short  →  ExitRate_High",0.142092,0.852970,3.340889
+"ExitRate_High  →  BounceRate_High, ProductTime_Short",0.142092,0.556544,3.340889
+"InfoPages_Visited, ProductPages_High  →  ProductTime_Long",0.085239,0.657697,3.334460
+"AdminPages_Many, ProductPages_High  →  ProductTime_Long",0.077534,0.626885,3.178246
+"BounceRate_High, InfoPages_None  →  ExitRate_High",0.162855,0.802558,3.143437
+"ExitRate_High  →  BounceRate_High, InfoPages_None",0.162855,0.637865,3.143437
+"AdminPages_None, ExitRate_High  →  BounceRate_High",0.143958,0.682692,3.019224
+"BounceRate_High  →  AdminPages_None, ExitRate_High",0.143958,0.636657,3.019224
+ExitRate_High  →  BounceRate_High,0.174209,0.682338,3.017657
+BounceRate_High  →  ExitRate_High,0.174209,0.770445,3.017657
+"BounceRate_High  →  ExitRate_High, InfoPages_None",0.162855,0.720230,3.008276
+"ExitRate_High, InfoPages_None  →  BounceRate_High",0.162855,0.680217,3.008276
+"AdminPages_Many, ProductTime_Long  →  ProductPages_High",0.077534,0.950298,2.999789
+"InfoPages_Visited, ProductTime_Long  →  ProductPages_High",0.085239,0.932564,2.943809
+"BounceRate_High  →  ExitRate_High, ProductTime_Short",0.142092,0.628407,2.937174
+"ExitRate_High, ProductTime_Short  →  BounceRate_High",0.142092,0.664139,2.937174
+"AdminPages_Many, ProductTime_Long  →  InfoPages_Visited",0.051095,0.626243,2.934842
+"ExitRate_High, ProductPages_Low  →  BounceRate_High",0.123439,0.646834,2.860639
+"BounceRate_High  →  ExitRate_High, ProductPages_Low",0.123439,0.545911,2.860639
+"InfoPages_Visited, ProductTime_Long  →  AdminPages_Many",0.051095,0.559006,2.855239
+"BounceRate_Low, ProductPages_High  →  ProductTime_Long",0.162530,0.556203,2.819895
+"ProductTime_Long  →  BounceRate_Low, ProductPages_High",0.162530,0.824013,2.819895
+"ExitRate_Low, ProductTime_Long  →  ProductPages_High",0.167478,0.892394,2.817004
+"ProductPages_High  →  ExitRate_Low, ProductTime_Long",0.167478,0.528674,2.817004
+"BounceRate_Low, ProductTime_Long  →  ProductPages_High",0.162530,0.891856,2.815305
+"ProductPages_High  →  BounceRate_Low, ProductTime_Long",0.162530,0.513057,2.815305
+"AdminPages_Many, InfoPages_Visited  →  ProductTime_Long",0.051095,0.553603,2.806712
+"ExitRate_Low, ProductPages_High  →  ProductTime_Long",0.167478,0.553174,2.804540
+"ProductTime_Long  →  ExitRate_Low, ProductPages_High",0.167478,0.849095,2.804540
+ProductTime_Long  →  ProductPages_High,0.172912,0.876645,2.767289
+ProductPages_High  →  ProductTime_Long,0.172912,0.545827,2.767289
+"AdminPages_None, ProductPages_Low  →  ExitRate_High",0.169424,0.700302,2.742923
+"ExitRate_High  →  AdminPages_None, ProductPages_Low",0.169424,0.663596,2.742923
+"InfoPages_Visited, ProductPages_High  →  AdminPages_Many",0.069262,0.534418,2.729650
+"AdminPages_Few, ProductTime_Long  →  ProductPages_High",0.060260,0.836712,2.641233
+"AdminPages_Few, ProductPages_High  →  ProductTime_Long",0.060260,0.518855,2.630542
+"AdminPages_Many, ProductPages_High  →  InfoPages_Visited",0.069262,0.560000,2.624401
+"InfoPages_None, ProductTime_Long  →  ProductPages_High",0.087672,0.828352,2.614845
+"ExitRate_High, ProductTime_Short  →  ProductPages_Low",0.182157,0.851403,2.515647
+"ProductPages_Low  →  ExitRate_High, ProductTime_Short",0.182157,0.538222,2.515647
+"BounceRate_Low, ExitRate_High  →  ProductPages_Low",0.067397,0.831000,2.455363
+"AdminPages_None, ExitRate_High  →  ProductPages_Low",0.169424,0.803462,2.373995
+"ProductPages_Low  →  AdminPages_None, ExitRate_High",0.169424,0.500599,2.373995
+"AdminPages_Many, InfoPages_Visited  →  ProductPages_High",0.069262,0.750439,2.368898
+"BounceRate_High, ProductTime_Short  →  ProductPages_Low",0.130576,0.783836,2.316008
+"ExitRate_High  →  AdminPages_None, ProductTime_Short",0.184590,0.722999,2.308877
+"AdminPages_None, ProductTime_Short  →  ExitRate_High",0.184590,0.589485,2.308877
+"InfoPages_None, ProductPages_Low  →  ExitRate_High",0.185401,0.585853,2.294655
+"ExitRate_High  →  InfoPages_None, ProductPages_Low",0.185401,0.726175,2.294655
+"ExitRate_High, InfoPages_None  →  ProductPages_Low",0.185401,0.774390,2.288098
+"ProductPages_Low  →  ExitRate_High, InfoPages_None",0.185401,0.547807,2.288098
+"ExitRate_High  →  ProductPages_Low, ProductTime_Short",0.182157,0.713469,2.269041
+"ProductPages_Low, ProductTime_Short  →  ExitRate_High",0.182157,0.579314,2.269041
+ExitRate_High  →  ProductPages_Low,0.190835,0.747459,2.208523
+ProductPages_Low  →  ExitRate_High,0.190835,0.563863,2.208523
+"BounceRate_High  →  AdminPages_None, ProductPages_Low",0.120276,0.531923,2.198661
+"AdminPages_None, ProductTime_Short  →  ProductPages_Low",0.226358,0.722870,2.135870
+"ProductPages_Low  →  AdminPages_None, ProductTime_Short",0.226358,0.668823,2.135870
+"AdminPages_None, BounceRate_High  →  ProductPages_Low",0.120276,0.712981,2.106651
+"BounceRate_High, ExitRate_High  →  ProductPages_Low",0.123439,0.708566,2.093607
+"AdminPages_Many  →  BounceRate_Low, ProductPages_High",0.118329,0.604391,2.068316
+"AdminPages_Many, BounceRate_Low  →  ProductPages_High",0.118329,0.649599,2.050578
+"AdminPages_Many  →  ExitRate_Low, ProductPages_High",0.121006,0.618061,2.041440
+"AdminPages_Many, ExitRate_Low  →  ProductPages_High",0.121006,0.640893,2.023097
+"ExitRate_Low, InfoPages_Visited  →  ProductPages_High",0.125547,0.635729,2.006794
+"BounceRate_Low, InfoPages_Visited  →  ProductPages_High",0.120762,0.634968,2.004392
+AdminPages_Many  →  ProductPages_High,0.123682,0.631732,1.994176
+"BounceRate_High, InfoPages_None  →  ProductPages_Low",0.133820,0.659472,1.948549
+"InfoPages_Visited  →  ExitRate_Low, ProductPages_High",0.125547,0.588369,1.943369
+"InfoPages_Visited  →  BounceRate_Low, ProductPages_High",0.120762,0.565945,1.936746
+"BounceRate_High  →  AdminPages_None, ProductTime_Short",0.136902,0.605452,1.933495
+"ProductPages_Low  →  InfoPages_None, ProductTime_Short",0.294566,0.870357,1.917710
+"InfoPages_None, ProductTime_Short  →  ProductPages_Low",0.294566,0.649035,1.917710
+InfoPages_Visited  →  ProductPages_High,0.129603,0.607374,1.917285
+"ExitRate_High, ProductPages_Low  →  ProductTime_Short",0.182157,0.954526,1.906269
+"ExitRate_High, ProductPages_Low  →  AdminPages_None",0.169424,0.887803,1.897817
+"BounceRate_High, ProductPages_Low  →  ProductTime_Short",0.130576,0.940421,1.878099
+"BounceRate_High  →  InfoPages_None, ProductPages_Low",0.133820,0.591822,1.870109
+"AdminPages_None, ProductPages_Low  →  ProductTime_Short",0.226358,0.935635,1.868543
+"ExitRate_High  →  AdminPages_None, InfoPages_None",0.204298,0.800191,1.859821
+"InfoPages_None, ProductPages_Low  →  ProductTime_Short",0.294566,0.930805,1.858896
+"ProductTime_Short  →  InfoPages_None, ProductPages_Low",0.294566,0.588273,1.858896
+ProductPages_Low  →  ProductTime_Short,0.314436,0.929068,1.855427
+ProductTime_Short  →  ProductPages_Low,0.314436,0.627956,1.855427
+"BounceRate_High, ProductPages_Low  →  AdminPages_None",0.120276,0.866238,1.851720
+"ExitRate_High, ProductTime_Short  →  AdminPages_None",0.184590,0.862775,1.844316
+"BounceRate_Low, ProductPages_Low  →  ProductTime_Short",0.183861,0.921170,1.839655
+"BounceRate_High  →  ProductPages_Low, ProductTime_Short",0.130576,0.577475,1.836540
+"ExitRate_High, InfoPages_None  →  AdminPages_None",0.204298,0.853320,1.824104
+BounceRate_High  →  ProductPages_Low,0.138848,0.614060,1.814369
+"AdminPages_Few, ProductPages_Low  →  ProductTime_Short",0.072019,0.907975,1.813304
+"ExitRate_Low, ProductPages_Low  →  ProductTime_Short",0.132279,0.896154,1.789695
+"ExitRate_High  →  InfoPages_None, ProductTime_Short",0.205191,0.803685,1.770807
+"BounceRate_Low, ExitRate_High  →  ProductTime_Short",0.071857,0.886000,1.769417
+"BounceRate_High, ExitRate_High  →  AdminPages_None",0.143958,0.826350,1.766452
+ExitRate_High  →  AdminPages_None,0.210868,0.825921,1.765535
+"BounceRate_Low, ExitRate_High  →  AdminPages_None",0.066910,0.825000,1.763566
+"BounceRate_High, ProductTime_Short  →  AdminPages_None",0.136902,0.821811,1.756749
+"AdminPages_None, ExitRate_High  →  ProductTime_Short",0.184590,0.875385,1.748217
+"ExitRate_High, InfoPages_None  →  ProductTime_Short",0.205191,0.857046,1.711593
+"BounceRate_High, InfoPages_None  →  AdminPages_None",0.161395,0.795364,1.700214
+ExitRate_High  →  ProductTime_Short,0.213950,0.837992,1.673542
+"AdminPages_Many, InfoPages_None  →  ProductPages_High",0.054420,0.525862,1.659979
+"BounceRate_High  →  AdminPages_None, InfoPages_None",0.161395,0.713773,1.658968
+"BounceRate_High, ExitRate_High  →  ProductTime_Short",0.142092,0.815642,1.628907
+"ProductPages_Low  →  BounceRate_Low, ProductTime_Short",0.183861,0.543254,1.625807
+"BounceRate_Low, ProductTime_Short  →  ProductPages_Low",0.183861,0.550243,1.625807
+"AdminPages_None, BounceRate_High  →  ProductTime_Short",0.136902,0.811538,1.620711
+"ProductPages_Low  →  AdminPages_None, InfoPages_None",0.235523,0.695902,1.617432
+"AdminPages_None, InfoPages_None  →  ProductPages_Low",0.235523,0.547408,1.617432
+BounceRate_High  →  AdminPages_None,0.168694,0.746055,1.594808
+"InfoPages_None, ProductPages_Low  →  AdminPages_None",0.235523,0.744234,1.590916
+"AdminPages_None  →  InfoPages_None, ProductPages_Low",0.235523,0.503467,1.590916
+"BounceRate_High, InfoPages_None  →  ProductTime_Short",0.157340,0.775380,1.548499
+"ProductPages_Low, ProductTime_Short  →  AdminPages_None",0.226358,0.719887,1.538870
+"BounceRate_High  →  InfoPages_None, ProductTime_Short",0.157340,0.695839,1.533184
+"AdminPages_None, ProductTime_Medium  →  ProductPages_Medium",0.058556,0.527392,1.529698
+ProductPages_Low  →  AdminPages_None,0.241930,0.714833,1.528068
+AdminPages_None  →  ProductPages_Low,0.241930,0.517164,1.528068
+"AdminPages_Few, ProductTime_Medium  →  ProductPages_Medium",0.063179,0.522468,1.515416
+"AdminPages_Few, ProductTime_Short  →  ProductPages_Low",0.072019,0.501979,1.483200
+"InfoPages_None, ProductTime_Medium  →  ProductPages_Medium",0.115815,0.510365,1.480309
+BounceRate_High  →  ProductTime_Short,0.166586,0.736729,1.471310
+"ExitRate_Low, ProductTime_Short  →  ProductPages_Medium",0.144201,0.502828,1.458450
+"InfoPages_None, ProductTime_Short  →  AdminPages_None",0.300730,0.662616,1.416445
+"AdminPages_None  →  InfoPages_None, ProductTime_Short",0.300730,0.642857,1.416445
+"AdminPages_None, InfoPages_None  →  ProductTime_Short",0.300730,0.698963,1.395889
+"ProductTime_Short  →  AdminPages_None, InfoPages_None",0.300730,0.600583,1.395889
+ProductTime_Short  →  AdminPages_None,0.313139,0.625364,1.336814
+AdminPages_None  →  ProductTime_Short,0.313139,0.669383,1.336814
+"BounceRate_Low, ProductPages_High  →  ExitRate_Low",0.290511,0.994172,1.335018
+"AdminPages_Many  →  BounceRate_Low, ExitRate_Low",0.180454,0.921707,1.330443
+"AdminPages_Many, BounceRate_Low  →  ExitRate_Low",0.180454,0.990650,1.330289
+"BounceRate_Low, ProductTime_Long  →  ExitRate_Low",0.180211,0.988874,1.327904
+"ProductPages_High  →  BounceRate_Low, ExitRate_Low",0.290511,0.917051,1.323722
+"AdminPages_Many, ProductTime_Long  →  ExitRate_Low",0.080211,0.983101,1.320152
+"ProductTime_Long  →  BounceRate_Low, ExitRate_Low",0.180211,0.913651,1.318815
+"AdminPages_Many, ProductPages_High  →  ExitRate_Low",0.121006,0.978361,1.313786
+"BounceRate_Low, InfoPages_Visited  →  ExitRate_Low",0.185645,0.976119,1.310777
+"InfoPages_Visited, ProductTime_Long  →  ExitRate_Low",0.088970,0.973381,1.307099
+"BounceRate_Low, ProductTime_Medium  →  ExitRate_Low",0.250284,0.971969,1.305203
+"BounceRate_Low, ProductPages_Low  →  AdminPages_None",0.121655,0.609508,1.302919
+"AdminPages_Many, InfoPages_Visited  →  ExitRate_Low",0.089538,0.970123,1.302725
+"AdminPages_Many, ProductTime_Medium  →  ExitRate_Low",0.067883,0.968750,1.300881
+"InfoPages_Visited, ProductPages_High  →  ExitRate_Low",0.125547,0.968711,1.300828
+"ProductPages_High, ProductTime_Long  →  ExitRate_Low",0.167478,0.968574,1.300645
+AdminPages_Many  →  ExitRate_Low,0.188808,0.964374,1.295005
+"AdminPages_Few, ProductPages_High  →  ExitRate_Low",0.111841,0.962989,1.293144
+"AdminPages_Many, InfoPages_None  →  ExitRate_Low",0.099270,0.959248,1.288121
+"AdminPages_Few, ProductTime_Long  →  ExitRate_Low",0.069019,0.958333,1.286893
+"BounceRate_Low, ProductPages_Medium  →  ExitRate_Low",0.270073,0.957447,1.285702
+"AdminPages_Few, BounceRate_Low  →  ExitRate_Low",0.280130,0.957317,1.285528
+ProductPages_High  →  ExitRate_Low,0.302758,0.955709,1.283369
+"AdminPages_Many, ProductPages_Medium  →  ExitRate_Low",0.052311,0.952733,1.279372
+ProductTime_Long  →  ExitRate_Low,0.187672,0.951480,1.277690
+"InfoPages_None, ProductPages_High  →  ExitRate_Low",0.177210,0.946707,1.271281
+"ProductPages_Medium  →  ExitRate_Low, InfoPages_None",0.238929,0.693013,1.266467
+"ProductPages_High, ProductTime_Medium  →  ExitRate_Low",0.124980,0.943084,1.266416
+"InfoPages_Visited, ProductTime_Medium  →  ExitRate_Low",0.070397,0.937365,1.258736
+"InfoPages_Visited  →  BounceRate_Low, ExitRate_Low",0.185645,0.870011,1.255823
+"InfoPages_None, ProductTime_Long  →  ExitRate_Low",0.098702,0.932567,1.252293
+"AdminPages_Many, ProductTime_Long  →  BounceRate_Low",0.078913,0.967197,1.249794
+"AdminPages_Few, ProductTime_Medium  →  ExitRate_Low",0.112409,0.929577,1.248278
+InfoPages_Visited  →  ExitRate_Low,0.197486,0.925504,1.242808
+"ExitRate_Low, ProductTime_Long  →  BounceRate_Low",0.180211,0.960242,1.240807
+"ExitRate_Low, ProductPages_High  →  BounceRate_Low",0.290511,0.959550,1.239913
+"AdminPages_None, ProductPages_Low  →  InfoPages_None",0.235523,0.973517,1.237598
+"AdminPages_Few, InfoPages_Visited  →  ExitRate_Low",0.076967,0.921359,1.237242
+"AdminPages_Many, ProductPages_High  →  BounceRate_Low",0.118329,0.956721,1.236258
+"ExitRate_High, ProductPages_Low  →  InfoPages_None",0.185401,0.971526,1.235067
+"AdminPages_Many, ExitRate_Low  →  BounceRate_Low",0.180454,0.955756,1.235011
+"AdminPages_None, ExitRate_High  →  InfoPages_None",0.204298,0.968846,1.231660
+"BounceRate_High, ProductPages_Low  →  InfoPages_None",0.133820,0.963785,1.225226
+"AdminPages_None, ProductTime_Short  →  InfoPages_None",0.300730,0.960373,1.220889
+"AdminPages_None, ProductPages_High  →  ExitRate_Low",0.069911,0.908325,1.219739
+"ExitRate_High, ProductTime_Short  →  InfoPages_None",0.205191,0.959060,1.219219
+"InfoPages_Visited, ProductTime_Long  →  BounceRate_Low",0.086050,0.941437,1.216508
+"AdminPages_None, BounceRate_High  →  InfoPages_None",0.161395,0.956731,1.216258
+"ExitRate_Low, InfoPages_Visited  →  BounceRate_Low",0.185645,0.940041,1.214704
+"ProductPages_High, ProductTime_Long  →  BounceRate_Low",0.162530,0.939962,1.214603
+"AdminPages_Few, ProductPages_Medium  →  ExitRate_Low",0.127494,0.904488,1.214587
+"AdminPages_Few, ExitRate_Low  →  BounceRate_Low",0.280130,0.937059,1.210851
+"ProductTime_Medium  →  ExitRate_Low, InfoPages_None",0.199838,0.661654,1.209159
+"AdminPages_Many, InfoPages_Visited  →  BounceRate_Low",0.086131,0.933216,1.205885
+"AdminPages_Few  →  ExitRate_Low, InfoPages_None",0.221979,0.659836,1.205836
+"InfoPages_Visited, ProductPages_High  →  BounceRate_Low",0.120762,0.931790,1.204042
+"InfoPages_Visited, ProductPages_Medium  →  ExitRate_Low",0.055393,0.896325,1.203626
+AdminPages_Many  →  BounceRate_Low,0.182157,0.930406,1.202254
+ExitRate_Low  →  BounceRate_Low,0.692782,0.930298,1.202115
+BounceRate_Low  →  ExitRate_Low,0.692782,0.895200,1.202115
+"AdminPages_Few  →  BounceRate_Low, ExitRate_Low",0.280130,0.832690,1.201952
+ProductTime_Medium  →  ExitRate_Low,0.270235,0.894737,1.201493
+"BounceRate_High, ProductTime_Short  →  InfoPages_None",0.157340,0.944499,1.200708
+"BounceRate_Low, ExitRate_High  →  InfoPages_None",0.076561,0.944000,1.200074

@@ -1,0 +1,34 @@
+# Python virtual environments (never commit these)
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Testing / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and editor settings
+.env
+.vscode/
+.idea/
+
+# Temporary execution artefacts (tables/figures are committed on purpose)
+results/execution_log.txt

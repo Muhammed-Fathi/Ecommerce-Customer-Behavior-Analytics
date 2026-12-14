@@ -1,0 +1,9 @@
+metric,value
+sessions analysed,12330.0
+contamination setting,0.05
+sessions flagged anomalous,617.0
+share flagged (%),5.0
+purchase rate among normal (%),15.27
+purchase rate among anomalous (%),19.45
+mean anomaly score (normal),0.1513
+mean anomaly score (anomalous),-0.0501

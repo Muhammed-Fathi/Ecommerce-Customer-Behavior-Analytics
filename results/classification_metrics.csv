@@ -1,0 +1,6 @@
+,Accuracy,Precision (purchase),Recall (purchase),F1 (purchase),ROC-AUC,Average precision
+Baseline (majority class),0.845093,0.000000,0.000000,0.000000,,
+Logistic Regression (default),0.845499,0.523810,0.028796,0.054591,0.738796,0.322834
+Logistic Regression (tuned),0.650446,0.261905,0.691099,0.379856,0.740446,0.323257
+Random Forest (default),0.848743,0.571429,0.094241,0.161798,0.759886,0.367282
+Random Forest (tuned),0.768045,0.345277,0.554974,0.425703,0.773784,0.382958

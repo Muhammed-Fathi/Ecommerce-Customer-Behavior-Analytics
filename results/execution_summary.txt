@@ -1,0 +1,61 @@
+E-Commerce Data Mining – notebook execution summary
+=======================================================
+Timestamp (UTC)      : 2026-11-28 12:33:10
+Python               : 3.11.2 (Linux 6.1.158+)
+NumPy / pandas       : 2.4.6 / 3.1.1
+scikit-learn / mlxtend: 1.9.1 / 0.25.0
+Dataset rows / cols  : 12330 / 18 (raw columns; the working frame adds derived anomaly columns)
+Dataset SHA-256      : b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+Random seed          : 42
+Train / test sessions: 9864 / 2466
+Shared groups        : 0
+
+Tuned hyperparameters
+  Logistic Regression: {'model__C': 0.1}
+  Random Forest      : {'model__max_depth': 16, 'model__min_samples_leaf': 5, 'model__n_estimators': 300}
+
+Held-out test metrics
+  Baseline (majority class)        acc=0.8451 prec=0.0000 rec=0.0000 F1=0.0000 AUC=nan
+  Logistic Regression (default)    acc=0.8455 prec=0.5238 rec=0.0288 F1=0.0546 AUC=0.7388
+  Logistic Regression (tuned)      acc=0.6504 prec=0.2619 rec=0.6911 F1=0.3799 AUC=0.7404
+  Random Forest (default)          acc=0.8487 prec=0.5714 rec=0.0942 F1=0.1618 AUC=0.7599
+  Random Forest (tuned)            acc=0.7680 prec=0.3453 rec=0.5550 F1=0.4257 AUC=0.7738
+
+Association rules
+  frequent itemsets (min_support=0.05, max_len=3): 906
+  rules generated                                 : 1688
+  rules kept after filtering                      : 481
+  rules with Purchase as consequent                : 66
+
+Anomaly detection
+  sessions flagged (contamination=0.05): 617 (5.00 %)
+  purchase rate normal / anomalous     : 15.27 % / 19.45 %
+
+Figures saved:
+  results/figures/fig01_target_distribution.png
+  results/figures/fig02_numeric_histograms.png
+  results/figures/fig03_boxplots_numeric.png
+  results/figures/fig04_scatter_relationships.png
+  results/figures/fig05_categorical_distributions.png
+  results/figures/fig06_purchase_rate_groups.png
+  results/figures/fig07_correlation_heatmap.png
+  results/figures/fig08_gridsearch_results.png
+  results/figures/fig09_confusion_matrices.png
+  results/figures/fig10_roc_pr_curves.png
+  results/figures/fig11_model_comparison.png
+  results/figures/fig12_feature_importance.png
+  results/figures/fig13_association_rules.png
+  results/figures/fig14_anomaly_scores.png
+  results/figures/fig15_anomaly_comparison.png
+  results/figures/fig16_final_metrics.png
+
+Result tables saved:
+  results/anomaly_contamination_sensitivity.csv
+  results/anomaly_feature_comparison.csv
+  results/anomaly_summary.csv
+  results/association_rule_verification.csv
+  results/association_rules.csv
+  results/association_rules_behaviour_only.csv
+  results/association_rules_with_purchase.csv
+  results/classification_metrics.csv
+  results/preprocessing_summary.csv

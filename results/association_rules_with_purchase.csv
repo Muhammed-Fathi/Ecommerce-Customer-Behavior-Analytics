@@ -1,0 +1,67 @@
+rule,antecedent_text,support,confidence,lift
+"AdminPages_Many, Month_Nov  →  Purchase","AdminPages_Many, Month_Nov",0.022547,0.401734,2.596112
+"Month_Nov, ProductTime_Long  →  Purchase","Month_Nov, ProductTime_Long",0.030495,0.399151,2.579418
+"Month_Nov, ProductPages_High  →  Purchase","Month_Nov, ProductPages_High",0.039173,0.372973,2.410250
+"InfoPages_Visited, Month_Nov  →  Purchase","InfoPages_Visited, Month_Nov",0.022871,0.362934,2.345378
+"ExitRate_Low, Month_Nov  →  Purchase","ExitRate_Low, Month_Nov",0.058556,0.298717,1.930391
+"AdminPages_Many, ProductTime_Long  →  Purchase","AdminPages_Many, ProductTime_Long",0.023925,0.293241,1.894998
+"AdminPages_Few, Month_Nov  →  Purchase","AdminPages_Few, Month_Nov",0.022628,0.291841,1.885954
+"BounceRate_Low, Month_Nov  →  Purchase","BounceRate_Low, Month_Nov",0.057989,0.291718,1.885157
+"InfoPages_Visited, ProductTime_Long  →  Purchase","InfoPages_Visited, ProductTime_Long",0.026521,0.290151,1.875031
+"No_SpecialDay, ProductTime_Long  →  Purchase","No_SpecialDay, ProductTime_Long",0.048905,0.270161,1.745854
+"AdminPages_Many, ProductPages_High  →  Purchase","AdminPages_Many, ProductPages_High",0.033252,0.268852,1.737396
+"BounceRate_Low, ProductTime_Long  →  Purchase","BounceRate_Low, ProductTime_Long",0.048905,0.268358,1.734199
+"ExitRate_Low, ProductTime_Long  →  Purchase","ExitRate_Low, ProductTime_Long",0.049959,0.266206,1.720292
+"ExitRate_Low, New_Visitor  →  Purchase","ExitRate_Low, New_Visitor",0.033333,0.262956,1.699290
+"InfoPages_Visited, ProductPages_High  →  Purchase","InfoPages_Visited, ProductPages_High",0.034063,0.262829,1.698467
+"New_Visitor, Weekday  →  Purchase","New_Visitor, Weekday",0.025710,0.260905,1.686039
+"ProductPages_High, ProductTime_Long  →  Purchase","ProductPages_High, ProductTime_Long",0.045093,0.260788,1.685281
+"BounceRate_Low, New_Visitor  →  Purchase","BounceRate_Low, New_Visitor",0.033658,0.257764,1.665739
+ProductTime_Long  →  Purchase,ProductTime_Long,0.050284,0.254934,1.647452
+"AdminPages_Many, InfoPages_Visited  →  Purchase","AdminPages_Many, InfoPages_Visited",0.023520,0.254833,1.646798
+"ProductTime_Long, Weekday  →  Purchase","ProductTime_Long, Weekday",0.038848,0.253573,1.638658
+Month_Nov  →  Purchase,Month_Nov,0.061638,0.253502,1.638199
+"Month_Nov, No_SpecialDay  →  Purchase","Month_Nov, No_SpecialDay",0.061638,0.253502,1.638199
+"InfoPages_None, New_Visitor  →  Purchase","InfoPages_None, New_Visitor",0.029116,0.252461,1.631472
+"Month_Nov, Weekday  →  Purchase","Month_Nov, Weekday",0.044607,0.249207,1.610442
+New_Visitor  →  Purchase,New_Visitor,0.034225,0.249115,1.609844
+"BounceRate_Low, InfoPages_Visited  →  Purchase","BounceRate_Low, InfoPages_Visited",0.047364,0.249041,1.609366
+"ProductTime_Long, Returning_Visitor  →  Purchase","ProductTime_Long, Returning_Visitor",0.046715,0.248597,1.606502
+"New_Visitor, No_SpecialDay  →  Purchase","New_Visitor, No_SpecialDay",0.032928,0.248166,1.603716
+"AdminPages_Many, BounceRate_Low  →  Purchase","AdminPages_Many, BounceRate_Low",0.045093,0.247551,1.599741
+"ExitRate_Low, InfoPages_Visited  →  Purchase","ExitRate_Low, InfoPages_Visited",0.048743,0.246817,1.594998
+"Month_Nov, Returning_Visitor  →  Purchase","Month_Nov, Returning_Visitor",0.051014,0.245991,1.589661
+"AdminPages_Many, No_SpecialDay  →  Purchase","AdminPages_Many, No_SpecialDay",0.045337,0.245606,1.587173
+"No_SpecialDay, ProductPages_High  →  Purchase","No_SpecialDay, ProductPages_High",0.069992,0.243716,1.574960
+"AdminPages_Many, ExitRate_Low  →  Purchase","AdminPages_Many, ExitRate_Low",0.045823,0.242698,1.568376
+"BounceRate_Low, ProductPages_High  →  Purchase","BounceRate_Low, ProductPages_High",0.070722,0.242021,1.564001
+"InfoPages_Visited, No_SpecialDay  →  Purchase","InfoPages_Visited, No_SpecialDay",0.047526,0.239967,1.550732
+"ExitRate_Low, ProductPages_High  →  Purchase","ExitRate_Low, ProductPages_High",0.072263,0.238682,1.542426
+"InfoPages_Visited, Weekday  →  Purchase","InfoPages_Visited, Weekday",0.037145,0.237799,1.536717
+AdminPages_Many  →  Purchase,AdminPages_Many,0.046310,0.236537,1.528564
+"AdminPages_Many, Returning_Visitor  →  Purchase","AdminPages_Many, Returning_Visitor",0.039740,0.236486,1.528238
+"InfoPages_Visited, Returning_Visitor  →  Purchase","InfoPages_Visited, Returning_Visitor",0.044444,0.232993,1.505664
+InfoPages_Visited  →  Purchase,InfoPages_Visited,0.049716,0.232991,1.505651
+"AdminPages_Many, Weekday  →  Purchase","AdminPages_Many, Weekday",0.034388,0.232711,1.503842
+"AdminPages_Few, ProductTime_Medium  →  Purchase","AdminPages_Few, ProductTime_Medium",0.028062,0.232059,1.499627
+ProductPages_High  →  Purchase,ProductPages_High,0.072506,0.228879,1.479074
+"ProductPages_High, Weekday  →  Purchase","ProductPages_High, Weekday",0.054420,0.228542,1.476900
+"AdminPages_Few, ProductPages_High  →  Purchase","AdminPages_Few, ProductPages_High",0.026521,0.228352,1.475671
+"BounceRate_Low, ProductTime_Medium  →  Purchase","BounceRate_Low, ProductTime_Medium",0.058070,0.225512,1.457317
+"InfoPages_None, ProductTime_Long  →  Purchase","InfoPages_None, ProductTime_Long",0.023763,0.224521,1.450914
+"ExitRate_Low, ProductTime_Medium  →  Purchase","ExitRate_Low, ProductTime_Medium",0.059935,0.221789,1.433257
+"AdminPages_Many, InfoPages_None  →  Purchase","AdminPages_Many, InfoPages_None",0.022790,0.220219,1.423116
+"ProductPages_High, Returning_Visitor  →  Purchase","ProductPages_High, Returning_Visitor",0.064882,0.220022,1.421840
+"ProductPages_Medium, ProductTime_Medium  →  Purchase","ProductPages_Medium, ProductTime_Medium",0.032198,0.219095,1.415849
+"InfoPages_None, Month_Nov  →  Purchase","InfoPages_None, Month_Nov",0.038767,0.215218,1.390798
+"AdminPages_Few, BounceRate_Low  →  Purchase","AdminPages_Few, BounceRate_Low",0.062530,0.213692,1.380933
+"AdminPages_Few, ProductPages_Medium  →  Purchase","AdminPages_Few, ProductPages_Medium",0.030089,0.213464,1.379459
+"AdminPages_Few, ExitRate_Low  →  Purchase","AdminPages_Few, ExitRate_Low",0.063179,0.211340,1.365736
+"No_SpecialDay, ProductTime_Medium  →  Purchase","No_SpecialDay, ProductTime_Medium",0.057664,0.210480,1.360175
+"ExitRate_Low, Weekend  →  Purchase","ExitRate_Low, Weekend",0.038605,0.209692,1.355083
+"ExitRate_Low, No_SpecialDay  →  Purchase","ExitRate_Low, No_SpecialDay",0.141200,0.205695,1.329254
+"InfoPages_None, ProductPages_High  →  Purchase","InfoPages_None, ProductPages_High",0.038443,0.205373,1.327172
+"BounceRate_Low, Weekend  →  Purchase","BounceRate_Low, Weekend",0.038605,0.205261,1.326450
+"BounceRate_Low, ExitRate_Low  →  Purchase","BounceRate_Low, ExitRate_Low",0.142092,0.205104,1.325437
+"AdminPages_Few, No_SpecialDay  →  Purchase","AdminPages_Few, No_SpecialDay",0.063747,0.203997,1.318282
+ProductTime_Medium  →  Purchase,ProductTime_Medium,0.061071,0.202202,1.306682

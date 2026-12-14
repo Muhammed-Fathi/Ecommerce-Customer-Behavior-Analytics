@@ -1,0 +1,4 @@
+rule,support (mlxtend),support (manual),confidence (mlxtend),confidence (manual),lift (mlxtend),lift (manual),all_match
+ProductPages_High -> ProductTime_Long,0.172912,0.172912,0.545827,0.545827,2.767289,2.767289,True
+BounceRate_High -> ExitRate_High,0.174209,0.174209,0.770445,0.770445,3.017657,3.017657,True
+"AdminPages_Many, ProductPages_High -> ProductTime_Long",0.077534,0.077534,0.626885,0.626885,3.178246,3.178246,True

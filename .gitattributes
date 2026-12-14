@@ -1,0 +1,4 @@
+# Keep the raw dataset byte-for-byte identical on every operating system.
+# Without this, Git may convert CRLF <-> LF on checkout (e.g. with core.autocrlf=true
+# on Windows), which would change the file size and break the recorded SHA-256.
+data/online_shoppers_intention.csv -text
